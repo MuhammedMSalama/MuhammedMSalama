@@ -33,7 +33,7 @@ Also in production: an **OpenAI chat and voice assistant** with live transcripti
 
 Open-source Laravel package, featured on Laravel News. One Artisan command scaffolds a full API module: Repository, Service, Policy, OpenAPI docs and tests.
 
-<a href="https://github.com/MuhammedMSalama/LaravelBase"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammedMSalama&repo=LaravelBase&bg_color=00000000&title_color=FF2D20&text_color=8B949E&icon_color=FF2D20&hide_border=true" alt="laravel-base" /></a>
+<a href="https://github.com/MuhammedMSalama/LaravelBase"><img src="./profile/pin-LaravelBase.svg" alt="laravel-base" /></a>
 
 <a href="https://packagist.org/packages/muhammedsalama/laravel-base"><img src="https://img.shields.io/packagist/v/muhammedsalama/laravel-base?style=flat-square&color=FF2D20&label=packagist" alt="Packagist version" /></a>
 
@@ -44,8 +44,8 @@ php artisan make:module Product
 
 ### More open source
 
-<a href="https://github.com/MuhammedMSalama/ChatMessage"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammedMSalama&repo=ChatMessage&bg_color=00000000&title_color=FF2D20&text_color=8B949E&icon_color=FF2D20&hide_border=true" alt="ChatMessage" /></a>
-<a href="https://github.com/MuhammedMSalama/laravel-repository-service-pattern"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammedMSalama&repo=laravel-repository-service-pattern&bg_color=00000000&title_color=FF2D20&text_color=8B949E&icon_color=FF2D20&hide_border=true" alt="laravel-repository-service-pattern" /></a>
+<a href="https://github.com/MuhammedMSalama/ChatMessage"><img src="./profile/pin-ChatMessage.svg" alt="ChatMessage" /></a>
+<a href="https://github.com/MuhammedMSalama/laravel-repository-service-pattern"><img src="./profile/pin-laravel-repository-service-pattern.svg" alt="laravel-repository-service-pattern" /></a>
 
 ---
 
@@ -63,7 +63,7 @@ Currently learning Node.js.
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MuhammedMSalama&show_icons=true&count_private=true&hide=contribs&bg_color=00000000&title_color=FF2D20&text_color=8B949E&icon_color=FF2D20&hide_border=true" alt="GitHub stats" />
+<img height="165" src="./profile/stats.svg" alt="GitHub stats" />
 <img height="165" src="https://streak-stats.demolab.com?user=MuhammedMSalama&background=00000000&hide_border=true&ring=FF2D20&fire=FF2D20&currStreakLabel=FF2D20&currStreakNum=8B949E&sideNums=8B949E&sideLabels=8B949E&dates=8B949E&stroke=30363D" alt="GitHub streak" />
 
 </div>
